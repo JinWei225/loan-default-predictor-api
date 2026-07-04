@@ -41,7 +41,6 @@ def predict(data: LoanApplication):
     }
     df = pd.DataFrame([row])
 
-    # --- Fixed rules, same order as training ---
     for col in ["NumberOfTime30-59DaysPastDueNotWorse",
                 "NumberOfTime60-89DaysPastDueNotWorse",
                 "NumberOfTimes90DaysLate"]:
